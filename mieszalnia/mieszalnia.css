@@ -1,0 +1,28 @@
+body {
+    font-family: 'Georgia';
+    text-align: center;
+    background-color: LightSteelBlue;
+
+}
+
+main {
+    padding: 30px;
+    overflow-y: auto;
+    height: 400px;
+}
+
+img {
+    width: 80%;
+}
+
+table {
+    width: 70%;
+    margin: auto;
+    border: 1px dotted Maroon;
+}
+
+footer {
+    background-color: orange;
+    padding: 10px;  
+    position: relative; 
+}

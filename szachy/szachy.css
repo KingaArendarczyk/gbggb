@@ -1,0 +1,31 @@
+header {
+    font-family: Helvetica;
+    background-color: #FFD966;
+    text-align: center;
+    margin: 20px;
+}
+
+aside{
+    background-color: #FFD966;
+    width: 25%;
+    height: 450px;
+}
+
+div{
+    font-family: Helvetica;
+    background-color: #C5E0B4;
+    width: 75%;
+    height: 450px;
+    text-align: center;
+
+}
+
+
+
+footer {
+    font-family: Helvetica;
+    background-color: #FFD966;
+    text-align: center;
+    margin: 20px;
+    text-size-adjust: 120%;
+}

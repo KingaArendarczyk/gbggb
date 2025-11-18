@@ -1,0 +1,30 @@
+body {
+    font-family: Verdana;
+    text-align: center;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    margin-left: 3%;
+    margin-right: 3%;
+}
+
+header {
+    background-color: #FDFAAA;
+    margin: 10px;
+
+}
+
+section {
+    background-color: #FFA6A6;
+    width: 79%;
+    height: 600px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 0;
+    margin-right: 0;
+
+}
+
+
+footer {
+    background-color: #5BBB77 ;
+}

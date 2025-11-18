@@ -1,0 +1,38 @@
+header {
+background-color: #409FFF;
+color: white;
+text-size-adjust: 120%;
+margin: 10px;
+}
+
+body {
+    background-color: #DDEEDD;
+    font-family: tahoma;
+    text-align: center;
+    
+}
+
+main{
+    text-align: left;
+    width: 30%;
+    height: 650px;
+    background-color: #E4C0A8;
+}
+
+footer {
+    color: white;
+text-size-adjust: 120%;
+margin: 10px;
+background-color: #A0A0A0;
+}
+
+nav{
+    background-color: #FFFFFF;
+    word-spacing: 30px;
+    margin: 10px;
+}
+
+div {
+    width: 70%;
+    height: 650px;
+}
